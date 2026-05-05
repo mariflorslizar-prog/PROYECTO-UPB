@@ -1,0 +1,13 @@
+<h2>Panel Admin</h2>
+
+<a href="/exportar">Exportar Excel</a>
+
+<table border="1">
+{% for e in estudiantes %}
+<tr>
+<td>{{e[4]}}</td>
+<td>{{e[1]}}</td>
+<td>{{e[11]}}</td>
+</tr>
+{% endfor %}
+</table>

@@ -1,0 +1,25 @@
+body{
+    font-family:'Segoe UI';
+    background: linear-gradient(135deg,#002147,#0055aa);
+}
+
+.container{
+    width:600px;
+    margin:auto;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+}
+
+input, select{
+    width:100%;
+    padding:10px;
+    margin:8px 0;
+}
+
+button{
+    padding:15px;
+    width:100%;
+    background:#002147;
+    color:white;
+}
